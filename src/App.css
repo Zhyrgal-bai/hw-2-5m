@@ -1,0 +1,26 @@
+.app {
+  font-family: Arial, sans-serif;
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  background: #fafafa;
+}
+
+h1 {
+  color: #0f172a;
+}
+
+button {
+  margin: 0.35rem;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid #888;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0f4ff;
+}
